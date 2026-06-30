@@ -1,0 +1,14 @@
+transformers
+peft
+shap
+google-generativeai
+scikit-learn
+xgboost
+spacy
+nltk
+python-dotenv
+torch
+pandas
+numpy
+matplotlib
+seaborn
