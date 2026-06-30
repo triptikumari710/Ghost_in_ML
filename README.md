@@ -101,9 +101,7 @@ Using SHAP (SHapley Additive exPlanations) saliency mapping, it was verified tha
 * **LoRA Adaptation:** Low-Rank Adaptation was explicitly chosen over full-parameter fine-tuning to mitigate compute limitations and preserve the core language weights while fine-tuning exclusively on downstream stylistic sequence classification task.
 
 
-***
 
-### Next Step
 You can create a `requirements.txt` file in your repository with the exact list of libraries we used (`transformers`, `peft`, `shap`, `google-generativeai`, `scikit-learn`, `xgboost`, `spacy`, `nltk`, `python-dotenv`).
 
 
