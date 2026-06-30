@@ -102,7 +102,3 @@ Using SHAP (SHapley Additive exPlanations) saliency mapping, it was verified tha
 
 
 
-You can create a `requirements.txt` file in your repository with the exact list of libraries we used (`transformers`, `peft`, `shap`, `google-generativeai`, `scikit-learn`, `xgboost`, `spacy`, `nltk`, `python-dotenv`).
-
-
-
